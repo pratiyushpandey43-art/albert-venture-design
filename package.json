@@ -1,0 +1,10 @@
+{
+  "name": "albert-venture-design",
+  "version": "1.0.0",
+  "description": "Albert Venture Design - AI Growth Infrastructure website (Core 30 Entity Fortress)",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "serve": "node server.js"
+  }
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Operator working with Albert Venture Design AI assistant">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#080A0D"/><stop offset="0.5" stop-color="#101A25"/><stop offset="1" stop-color="#11151A"/>
+    </linearGradient>
+    <linearGradient id="goldg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C9A86A"/><stop offset="1" stop-color="#E2C68E"/>
+    </linearGradient>
+    <linearGradient id="iceg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8ED8FF"/><stop offset="1" stop-color="#BFEAFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#8ED8FF" stop-opacity="0.12"/><stop offset="1" stop-color="#8ED8FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#hbg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <!-- desk -->
+  <rect x="0" y="640" width="1600" height="260" fill="#0c1117"/>
+  <rect x="0" y="640" width="1600" height="3" fill="#28303A"/>
+  <!-- person (operator) -->
+  <g>
+    <ellipse cx="470" cy="900" rx="210" ry="150" fill="#18202a"/>
+    <rect x="300" y="470" width="340" height="200" rx="90" fill="#1d2733"/>
+    <circle cx="470" cy="400" r="92" fill="#202b38"/>
+    <path d="M392 392 a78 78 0 0 1 156 0" fill="none" stroke="#2a3543" stroke-width="14"/>
+    <circle cx="470" cy="400" r="92" fill="#222d3a" opacity="0.0"/>
+  </g>
+  <!-- laptop -->
+  <rect x="360" y="600" width="220" height="60" rx="8" fill="#11151A" stroke="#28303A"/>
+  <rect x="372" y="560" width="196" height="44" rx="4" fill="#0c1117" stroke="#28303A"/>
+  <rect x="384" y="570" width="120" height="8" rx="4" fill="url(#goldg)"/>
+  <rect x="384" y="586" width="80" height="6" rx="3" fill="#28303A"/>
+  <!-- AI assistant panel -->
+  <rect x="980" y="250" width="430" height="430" rx="22" fill="#11151A" stroke="#28303A"/>
+  <circle cx="1030" cy="300" r="16" fill="url(#iceg)"/>
+  <rect x="1060" y="294" width="120" height="12" rx="6" fill="#9BA5B1"/>
+  <rect x="1010" y="350" width="370" height="14" rx="7" fill="#1d2733"/>
+  <rect x="1010" y="378" width="300" height="14" rx="7" fill="#1d2733"/>
+  <rect x="1010" y="430" width="370" height="120" rx="12" fill="#0c1117" stroke="#28303A"/>
+  <g stroke="url(#iceg)" stroke-width="5" stroke-linecap="round">
+    <line x1="1030" y1="490" x2="1030" y2="510"/><line x1="1050" y1="476" x2="1050" y2="524"/>
+    <line x1="1070" y1="484" x2="1070" y2="516"/><line x1="1090" y1="468" x2="1090" y2="532"/>
+    <line x1="1110" y1="488" x2="1110" y2="512"/><line x1="1130" y1="472" x2="1130" y2="528"/>
+    <line x1="1150" y1="486" x2="1150" y2="514"/><line x1="1170" y1="478" x2="1170" y2="522"/>
+    <line x1="1190" y1="490" x2="1190" y2="510"/>
+  </g>
+  <rect x="1010" y="600" width="200" height="44" rx="10" fill="url(#goldg)"/>
+  <rect x="1024" y="616" width="120" height="12" rx="6" fill="#080A0D"/>
+  <!-- connection -->
+  <path d="M710 560 C 820 420, 900 420, 980 380" fill="none" stroke="url(#iceg)" stroke-width="3" stroke-dasharray="6 8" opacity="0.6"/>
+</svg>
